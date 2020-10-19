@@ -1,1 +1,1 @@
-[ ](http://a?p=[[/onclick=alert(0) .]])
+<h1 onwheel=alert(1)>:grinning:</h1>
