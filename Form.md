@@ -1,2 +1,1 @@
-![a](https://www.google.com/image.png"onload="alert(1))
-![a]("onerror="alert(1))
+[ ](http://a?p=[[/onclick=alert(0) .]])
